@@ -43,7 +43,7 @@
 .businessContainerBox{ 
     max-height: 114vh;
     overflow-x: hidden;
-    padding: 10px;
+    
     overflow-y: scroll;
 }
  
