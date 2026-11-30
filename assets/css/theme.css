@@ -19,33 +19,34 @@
 
 .businessItems {
   display: flex;
-    gap: 7px;
-    flex-wrap: wrap;
-    align-items: center;
-    border: 1px solid #dadada;
-    border-radius: 10px;
-    margin-bottom: 5px;
-    padding: 7px 10px;
-    transition: all 0.2s ease-in-out;
-    background: #f6f6f6;
+  gap: 7px;
+  flex-wrap: wrap;
+  align-items: center;
+  border: 1px solid #dadada;
+  border-radius: 10px;
+  margin-bottom: 5px;
+  padding: 7px 10px;
+  transition: all 0.2s ease-in-out;
+  background: #f6f6f6;
 }
+
 .businessItems:hover {
   border: 1px solid #3a3a3a99;
 }
 
-@media(max-width:960px){
-  .businessItems{
+@media(max-width:960px) {
+  .businessItems {
     flex-direction: column;
     text-align: center;
   }
 }
 
-.businessContainerBox{ 
-    height: 510px;
-    overflow-x: hidden; 
-    overflow-y: scroll;
+.businessContainerBox {
+  height: 510px;
+  overflow-x: hidden;
+  overflow-y: scroll;
 }
- 
+
 
 input[type="checkbox"] {
   accent-color: #E8000B;
@@ -59,27 +60,27 @@ input[type="checkbox"] {
   flex: 2;
 }
 
-.businessPageTitle{
+.businessPageTitle {
   -webkit-text-stroke: 1px rgb(0, 0, 0);
-    font-size: 5rem;
-    text-align: center;
-    color: red;
+  font-size: 5rem;
+  text-align: center;
+  color: red;
 }
 
 .businessItems .details .title {
-    font-size: 2.7rem;
-    color: #e8000b;
-    line-height: 1.1;
-    -webkit-text-stroke: 1px #000000;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    width: 380px;
-    display: inline-block;
+  font-size: 2.7rem;
+  color: #e8000b;
+  line-height: 1.1;
+  -webkit-text-stroke: 1px #000000;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 380px;
+  display: inline-block;
 }
 
 .businessItems .details .address {
-  color: #343333; 
+  color: #343333;
   font-size: 20px;
 }
 
@@ -89,49 +90,53 @@ input[type="checkbox"] {
 }
 
 .businessItems .connect label {
-position: relative;
-cursor: pointer;
+  position: relative;
+  cursor: pointer;
 }
 
 .businessItems .connect input[type="checkbox"] {
- -webkit-appearance: none;
+  -webkit-appearance: none;
   appearance: none;
   outline: 0;
-  
+
 }
-.businessItems .connect input[type="checkbox"]:focus { 
-  outline: 0!important;
+
+.businessItems .connect input[type="checkbox"]:focus {
+  outline: 0 !important;
 }
+
 .businessItems .connect input[type="checkbox"]::before {
-    content: '';
-    height: 15px;
-    width: 15px;
-    position: relative;
-    border-radius: 50%;
-    border: 1px solid black;
-    display: inline-block;
-    top: 2px;
+  content: '';
+  height: 15px;
+  width: 15px;
+  position: relative;
+  border-radius: 50%;
+  border: 1px solid black;
+  display: inline-block;
+  top: 2px;
 }
+
 .businessItems .connect input[type="checkbox"]:checked::before {
-    content: '';
-    height: 15px;
-    width: 15px;
-    position: relative;
-    border-radius: 50%;
-    border: 1px solid black;
-    display: inline-block;
-    top: 2px;
-    background: rgb(0, 0, 0);
-    outline: 0;
+  content: '';
+  height: 15px;
+  width: 15px;
+  position: relative;
+  border-radius: 50%;
+  border: 1px solid black;
+  display: inline-block;
+  top: 2px;
+  background: rgb(0, 0, 0);
+  outline: 0;
 }
+
 .businessItems .connect input[type="checkbox"]:checked::after {
-   content: '\2713';
-    position: absolute;
-    border-radius: 50%; 
-    top: 0px; 
-    outline: 0;
-    left: 3px;
-    color: red;
+  content: '\2713';
+  position: absolute;
+  border-radius: 50%;
+  top: 0px;
+  outline: 0;
+  left: 3px;
+  color: red;
 }
 
 .businessItems .connect a {
@@ -10448,6 +10453,9 @@ video {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .eventBar .left ul li {
@@ -10818,11 +10826,12 @@ video {
 }
 
 .listContainer.business {
-    max-height: 61vh;
-    overflow-x: hidden;
-    padding: 10px;
-    overflow-y: scroll;
+  max-height: 61vh;
+  overflow-x: hidden;
+  padding: 10px;
+  overflow-y: scroll;
 }
+
 .listContainer.business label {
   display: block;
   margin: 8px 0;
