@@ -130,7 +130,7 @@ input[type="checkbox"] {
 }
 
 .businessItems .connect input[type="checkbox"]:checked::after {
-  content: '\2713';
+  content: '\2714';
   position: absolute;
   border-radius: 50%;
   top: 0px;
