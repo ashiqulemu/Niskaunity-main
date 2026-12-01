@@ -107,52 +107,7 @@ input[type="checkbox"] {
   font-size: 13px;
   color: black; 
 }
-
-/* .businessItems .connect input[type="checkbox"] {
-  -webkit-appearance: none;
-  appearance: none;
-  outline: 0;
-
-} */
-
-/* .businessItems .connect input[type="checkbox"]:focus {
-  outline: 0 !important;
-}
-
-.businessItems .connect input[type="checkbox"]::before {
-  content: '';
-  height: 15px;
-  width: 15px;
-  position: relative;
-  border-radius: 50%;
-  border: 1px solid black;
-  display: inline-block;
-  top: 2px;
-}
-
-.businessItems .connect input[type="checkbox"]:checked::before {
-  content: '';
-  height: 15px;
-  width: 15px;
-  position: relative;
-  border-radius: 50%;
-  border: 1px solid black;
-  display: inline-block;
-  top: 2px;
-  background: rgb(0, 0, 0);
-  outline: 0;
-}
-
-.businessItems .connect input[type="checkbox"]:checked::after {
-  content: '\2714';
-  position: absolute;
-  border-radius: 50%;
-  top: 0px;
-  outline: 0;
-  left: 3px;
-  color: red;
-} */
-
+ 
 .businessItems .connect a {
   font-size: 1.8rem;
 }
