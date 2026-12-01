@@ -87,7 +87,7 @@ input[type="checkbox"] {
 }
 
 .businessItems .details .address {
-  color: #343333;
+  color: #000;
   font-size: 17px;
   font-family: sans-serif;
     font-weight: bold;
@@ -113,7 +113,7 @@ input[type="checkbox"] {
 }
 
 .businessItems .connect .web {
-  color: #000000a3;
+  color: #000;
 }
 
 .businessItems .connect .phn {
@@ -125,7 +125,7 @@ input[type="checkbox"] {
 }
 
 .businessItems .connect .web:hover {
-  color: rgb(0, 0, 0);
+  color: rgb(73, 73, 73);
 }
 
 
