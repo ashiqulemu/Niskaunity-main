@@ -75,33 +75,47 @@ input[type="checkbox"] {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  width: 380px;
+  width: 350px;
   display: inline-block;
+}
+
+@media(max-width:768px) {
+  .businessItems .details .title {
+    width: 300px;
+    padding-top: 5px;
+  }
 }
 
 .businessItems .details .address {
   color: #343333;
-  font-size: 20px;
+  font-size: 17px;
+  font-family: sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .businessItems .connect {
   flex: 1;
   line-height: 1.7;
+  font-family: sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .businessItems .connect label {
   position: relative;
-  cursor: pointer;
+  font-size: 13px;
+  color: black; 
 }
 
-.businessItems .connect input[type="checkbox"] {
+/* .businessItems .connect input[type="checkbox"] {
   -webkit-appearance: none;
   appearance: none;
   outline: 0;
 
-}
+} */
 
-.businessItems .connect input[type="checkbox"]:focus {
+/* .businessItems .connect input[type="checkbox"]:focus {
   outline: 0 !important;
 }
 
@@ -137,10 +151,10 @@ input[type="checkbox"] {
   outline: 0;
   left: 3px;
   color: red;
-}
+} */
 
 .businessItems .connect a {
-  font-size: 2rem;
+  font-size: 1.8rem;
 }
 
 .businessItems .connect .web {
