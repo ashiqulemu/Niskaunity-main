@@ -90,24 +90,24 @@ input[type="checkbox"] {
   color: #000;
   font-size: 17px;
   font-family: sans-serif;
-    font-weight: bold;
-    text-transform: uppercase;
+  font-weight: bold;
+  text-transform: uppercase;
 }
 
 .businessItems .connect {
   flex: 1;
   line-height: 1.7;
   font-family: sans-serif;
-    font-weight: bold;
-    text-transform: uppercase;
+  font-weight: bold;
+  text-transform: uppercase;
 }
 
 .businessItems .connect label {
   position: relative;
   font-size: 13px;
-  color: black; 
+  color: black;
 }
- 
+
 .businessItems .connect a {
   font-size: 1.8rem;
 }
@@ -236,7 +236,7 @@ input[type="checkbox"] {
 }
 
 .border-5 {
-  border: 5px solid #e8000b;
+  border: 5px solid #000000;
 }
 
 .py-5 {
@@ -10614,6 +10614,32 @@ video {
 
 .event-single-details h1 {
   -webkit-text-stroke: 0.6px #000;
+  font-size: 6.4rem;
+}
+
+.event-single-details .para {
+  font-family: sans-serif;
+  color: #000;
+  font-size: 20px;
+}
+
+.btn-black-outline {
+  border: 2px solid black;
+  background: white;
+  color: black;
+  padding: 13px;
+}
+
+.btn-black-outline:hover {
+  border: 2px solid black;
+  background: black;
+  color: #fff;
+}
+
+@media(max-width:768px) {
+  .event-single-details h1 {
+    font-size: 3.4rem;
+  }
 }
 
 .event-status {
