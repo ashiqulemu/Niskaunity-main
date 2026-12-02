@@ -10254,7 +10254,7 @@ video {
   height: 300px;
   object-fit: cover;
   width: 100%;
-  border: 5px solid red;
+  border: 5px solid #000;
 }
 
 .volunteer-list .box-container .items:hover {
@@ -10283,7 +10283,7 @@ video {
 }
 
 .volunteer-list .box-container .items .bottom .decription {
-  font-size: 1.7rem;
+  font-size: 2rem;
   color: #fff;
 }
 
