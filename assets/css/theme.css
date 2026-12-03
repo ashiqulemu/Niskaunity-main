@@ -19,7 +19,7 @@
 
 .businessItems {
   display: flex;
-  gap: 7px;
+  gap: 11px;
   flex-wrap: wrap;
   align-items: center;
   border: 1px solid #dadada;
