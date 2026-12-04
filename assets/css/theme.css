@@ -11155,10 +11155,10 @@ video {
 
 @media (max-width: 992px) {
 
-  .mobile-adjust {
+  /* .mobile-adjust {
     display: flex;
     flex-direction: column-reverse;
-  }
+  } */
 
   .business-list .box-container .items {
     flex-basis: 48%;
