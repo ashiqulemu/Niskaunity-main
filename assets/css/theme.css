@@ -66,6 +66,34 @@ color: #000!important;
     margin-bottom: 15px; 
      
 }
+.subHeaderTitle{
+    font-size: 4rem;
+    background-color: #000000;
+    border: 5px solid red;
+    padding: 14px;
+    color: #fafafa;
+    letter-spacing: 2px;
+}
+
+@media(max-width:768px){
+  .subHeaderTitle{
+    font-size: 25px;
+  }
+}
+
+.mt-3{
+  margin-top: 10px;
+}
+
+#creditCardBox, #checkBoxContainer{
+  display: none;
+}
+#creditCardBox.active{
+  display: block;
+}
+#checkBoxContainer.active{
+  display: block;
+}
 
 .donate .form-control {
     font-family: sans-serif; 

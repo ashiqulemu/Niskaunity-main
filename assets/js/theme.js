@@ -567,3 +567,19 @@
       
     });
   }
+
+
+
+
+  function openCreditcard(checkbox) {
+			if (checkbox.checked == true) {
+				document.getElementById('creditCardBox').classList.add('active');
+				document.getElementById('checkBoxContainer').classList.remove('active');
+			}
+		}
+		function openCheck(checkbox) {
+			if (checkbox.checked == true) {
+				document.getElementById('checkBoxContainer').classList.add('active');
+				document.getElementById('creditCardBox').classList.remove('active');
+			}
+		}
