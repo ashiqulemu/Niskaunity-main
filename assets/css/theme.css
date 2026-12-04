@@ -60,6 +60,12 @@ color: #000!important;
     padding: 30px; 
      
 }
+.innerborder  {
+     border: 1px solid #dddddd;
+    padding: 20px;
+    margin-bottom: 15px; 
+     
+}
 
 .donate .form-control {
     font-family: sans-serif; 
