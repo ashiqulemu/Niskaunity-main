@@ -16,6 +16,86 @@
   src: url(../fonts/Newstar.otf);
 }
 
+.gap {
+  gap: 10px;
+}
+
+.donateInput{
+  height: 90px;
+  padding: 10px 10px 10px 50px;
+  width: 100%;
+  border: 1px solid lightgrey;
+  font-size: 4rem;
+  text-align: right;
+
+}
+
+.inputWraper{
+    position: relative;
+}
+.inputWraper::before{
+   content: "$";
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-64%);
+    font-size: 3rem;
+}
+.inputWraper::after{
+       content: "USD";
+    position: absolute;
+    left: 14px;
+    top: 74%;
+    transform: translateY(-64%);
+    font-size: 2rem;
+}
+ 
+
+.donateInput::placeholder{
+color: #000!important;
+}
+
+.donate  {
+     border: 1px solid #dddddd;
+    padding: 30px; 
+}
+
+.donate .form-control {
+    font-family: sans-serif; 
+}
+
+.donate input[type='radio'] {
+  accent-color: red;
+  width: 19px;
+  height: 19px;
+  margin: 4px -5px;
+}
+
+.fw-bold{
+  font-weight: bold;
+}
+
+.donate .sidebyside {
+  display: flex;
+  justify-content: space-between;
+  font-family: sans-serif;
+}
+
+.donate input[type='checkbox'] {
+  accent-color: red;
+  width: 19px;
+  height: 19px;
+  margin: 0px 4px;
+}
+
+.custom-form-control {
+  border: 1px solid gray;
+  border-radius: 15px;
+  padding: 10px;
+  height: 45px;
+  width: 100%;
+
+}
 
 .businessItems {
   display: flex;
@@ -10605,6 +10685,17 @@ video {
   background: #e8000b;
 }
 
+.event-single-details .event-circle {
+  height: 40px;
+  width: 40px;
+  /* background-color: #ff0202; */
+  outline: 3px solid #ff0303;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
 .event-single-details .title {
   font-size: 4rem;
   color: #ffffff;
@@ -10825,17 +10916,17 @@ video {
 
 }
 
-.productPurchase .product-options{
+.productPurchase .product-options {
   margin-bottom: 0;
   display: flex;
   align-items: center;
   gap: 10px;
   font-family: sans-serif;
   max-width: 100%;
- 
+
 }
 
-.btn-black-theme{
+.btn-black-theme {
   background: #000;
   padding: 15px;
   text-align: center;
@@ -10843,28 +10934,31 @@ video {
   color: #fff;
   border: 0;
 }
-.btn-black-theme:hover{
-  background: red; 
+
+.btn-black-theme:hover {
+  background: red;
 }
 
-.product-details-part{
+.product-details-part {
   background: #f2f2f2;
 }
 
-.productPurchase .product-options{
+
+.productPurchase .product-options {
   margin-bottom: 0;
   display: flex;
   align-items: center;
   gap: 10px;
   font-family: sans-serif;
   max-width: 100%;
- 
+
 }
 
-.productPurchase{
+.productPurchase {
   border: 1px solid #dddddd;
   padding: 30px;
 }
+
 .merchandise .product:hover .proPrice {
   display: none;
 }
