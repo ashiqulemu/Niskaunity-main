@@ -218,6 +218,47 @@ input[type="checkbox"] {
   }
 }
 
+
+.sumbit-formatting {
+  padding: 40px 0;
+}
+
+.sumbit-formatting .titleAdjust {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+}
+
+
+
+.sumbit-formatting .businessPageTitle {
+  color: #000;
+  text-decoration: underline; 
+  -webkit-text-stroke: 0;
+}
+
+@media(max-width:768px) {
+  .sumbit-formatting .titleAdjust {
+    flex-direction: column;
+  }
+
+  .sumbit-formatting .businessPageTitle {
+    font-size: 3rem;
+  }
+}
+
+.sumbit-formatting .block {
+  background: #e3e3e3;
+  color: #3b3939;
+  padding: 12px;
+}
+
+.sumbit-formatting .title {
+  margin-bottom: 0;
+  font-size: 60px;
+}
+
 .businessItems .details .address {
   color: #000;
   font-size: 17px;
@@ -11171,6 +11212,8 @@ video {
   .contact-info {
     text-align: center;
   }
+
+
 
 
 
